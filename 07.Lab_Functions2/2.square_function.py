@@ -9,3 +9,4 @@ result = square(5)
 
 #printing the result
 print("Square Result:", result)
+
