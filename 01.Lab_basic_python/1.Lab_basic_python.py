@@ -44,4 +44,3 @@ print("String input:", string_input)
 print("Integer input:", int_input)
 print("Float input:", float_input)
 
-
