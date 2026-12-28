@@ -26,3 +26,4 @@ print("Left Shift:", left_shift)
 # Bitwise right shift
 right_shift = a >> 2
 print("Right Shift:", right_shift)
+
